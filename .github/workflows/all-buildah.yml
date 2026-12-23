@@ -70,7 +70,7 @@ jobs:
       fail-fast: false
       matrix:
         compiler: [ gcc, clang ]
-        version: [ stable, 45, 44, 43 ]
+        version: [ stable, 46, 45, 44 ]
     uses: ./.github/workflows/reusable-docker-images-buildah.yml
     with:
       distribution: fedora
@@ -85,7 +85,7 @@ jobs:
       fail-fast: false
       matrix:
         compiler: [ gcc, clang ]
-        version: [ stonking, resolute, noble ]
+        version: [ tenacious, stonking, resolute, noble ]
     uses: ./.github/workflows/reusable-docker-images-buildah.yml
     with:
       distribution: ubuntu

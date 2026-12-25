@@ -38,8 +38,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        compiler: [ gcc ]
-        version: [ latest ]
+        compiler: [ gcc, clang ]
+        version: [ latest, edge, '3.25', '3.24' ]
     uses: ./.github/workflows/reusable-docker-images-buildah.yml
     with:
       distribution: alpine
